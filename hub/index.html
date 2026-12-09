@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#091510" />
+  <title>Green Info • Presenter &amp; Data Room Hub (HIS26_2YG2KG)</title>
+  <meta name="description" content="Cổng trình chiếu nhanh và điều hướng tài liệu Green Info: Web 3D Digital Twin, App AI, Video Demo, BA, BI, Thiết kế phần cứng và Slide Pitching." />
+  <link rel="stylesheet" href="styles.css?v=20261208a" />
+</head>
+<body>
+  <!-- Sticky Presenter Control Bar -->
+  <header class="presenter-bar">
+    <div class="pb-brand">
+      <div class="pb-logo" aria-hidden="true">GI</div>
+      <div>
+        <div class="pb-title">GREEN INFO &bull; PRESENTER HUB</div>
+        <div class="pb-sub">HIS26_2YG2KG &middot; Vòng Chung kết 2026</div>
+      </div>
+    </div>
+
+    <nav class="pb-tabs" id="hub-tabs" aria-label="Chuyển đổi hạng mục trình bày">
+      <button class="tab-btn active" data-tab="overview" aria-pressed="true">
+        <span>Tổng quan</span><span class="kbd-hint">1</span>
+      </button>
+      <button class="tab-btn" data-tab="web3d" aria-pressed="false">
+        <span>Web 3D</span><span class="kbd-hint">2</span>
+      </button>
+      <button class="tab-btn" data-tab="appai" aria-pressed="false">
+        <span>App AI</span><span class="kbd-hint">3</span>
+      </button>
+      <button class="tab-btn" data-tab="media" aria-pressed="false">
+        <span>Video Demo</span><span class="kbd-hint">4</span>
+      </button>
+      <button class="tab-btn" data-tab="babi" aria-pressed="false">
+        <span>BA &middot; BI &amp; Đề xuất</span><span class="kbd-hint">5</span>
+      </button>
+      <button class="tab-btn" data-tab="design" aria-pressed="false">
+        <span>Thiết kế &middot; Slide</span><span class="kbd-hint">6</span>
+      </button>
+    </nav>
+
+    <div class="pb-actions">
+      <a class="action-btn primary" href="https://drive.google.com/drive/folders/1WlfCZ8NatJDE0ZtJ-3u7UhE0IK1zvzPI" target="_blank" rel="noopener noreferrer" title="Mở kho Google Drive gốc để xem hoặc sửa tài liệu">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+        <span>Data Room Drive</span>
+      </a>
+      <button class="action-btn" id="btn-fullscreen" type="button" title="Bật / tắt toàn màn hình khi thuyết trình (phím F)">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+        <span id="lbl-fullscreen">Toàn màn hình</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="hub-main">
+    <!-- TAB 1: OVERVIEW -->
+    <section class="view-panel active" id="panel-overview" data-panel="overview">
+      <div class="content-wrap">
+        <div class="hero-banner">
+          <div>
+            <div class="hero-kicker">HUFLIT INNOVATION &amp; STARTUP 2026 &middot; HYBRID PORTAL</div>
+            <h1 class="hero-title">Trung tâm Trình diễn &amp; Tài liệu Green Info</h1>
+            <p class="hero-desc">
+              Chuyển đổi tức thì bằng phím <strong>1&ndash;6</strong> giữa <strong>Web 3D Digital Twin</strong>, <strong>App AI</strong>, <strong>Video kể chuyện</strong> và kho hồ sơ <strong>BA / BI / Thiết kế / Slide</strong> lưu trữ an toàn trên Google Drive.
+            </p>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-pill">
+              <div class="stat-num">02 Live Apps</div>
+              <div class="stat-lbl">Web 3D &amp; App AI</div>
+            </div>
+            <div class="stat-pill">
+              <div class="stat-num">06 Phân khu</div>
+              <div class="stat-lbl">Data Room chuẩn hóa</div>
+            </div>
+            <div class="stat-pill">
+              <div class="stat-num">Phím 1&ndash;6, F</div>
+              <div class="stat-lbl">Chuyển slide không cần tab</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Điều hướng nhanh theo từng hạng mục</h2>
+            <p class="sec-sub">Dùng trực tiếp khi Pitching, Q&amp;A với Ban Giám Khảo hoặc trao đổi Cố vấn Doanh nghiệp.</p>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1: Web 3D -->
+          <article class="asset-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge">Live Product &middot; 3D</span>
+                <span class="kbd-mini">Phím [2]</span>
+              </div>
+              <h3 class="card-title">Web 3D Digital Twin (Pilot Đà Lạt)</h3>
+              <p class="card-desc">Mô hình nhà vòm nông điện trượt lồng 6m &times; 12m, xoay nghiêng tấm pin &amp; tham quan góc nhìn người đi bộ bên trong.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-solid" type="button" data-jump="web3d">Mở ngay trong Hub</button>
+              <a class="btn btn-outline" href="../" target="_blank" rel="noopener noreferrer">Tab mới &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Card 2: App AI -->
+          <article class="asset-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge">Live Product &middot; App</span>
+                <span class="kbd-mini">Phím [3]</span>
+              </div>
+              <h3 class="card-title">Ứng dụng AI &amp; Giám sát IoT</h3>
+              <p class="card-desc">Mô phỏng điện thoại theo dõi vi khí hậu, kịch bản thời tiết, phát hiện trộm qua Camera AI &amp; kết nối mạch ESP32 Wokwi.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-solid" type="button" data-jump="appai">Mở ngay trong Hub</button>
+              <a class="btn btn-outline" href="../app/" target="_blank" rel="noopener noreferrer">Tab mới &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Video -->
+          <article class="asset-card sky">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge sky">Video &amp; Backup Offline</span>
+                <span class="kbd-mini">Phím [4]</span>
+              </div>
+              <h3 class="card-title">Video Kể chuyện &amp; Mô phỏng 3D</h3>
+              <p class="card-desc">Phát ngay video câu chuyện Green Info kèm link 02 clip dự phòng (Walkthrough luống dưa &amp; Cơ chế pin trượt lồng) trên Drive.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-solid" type="button" data-jump="media">Phát Video ngay</button>
+              <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1GLMmJmlm1rarLHN3hBJUWeE94_c2NJ6U" target="_blank" rel="noopener noreferrer">Drive Video &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Card 4: BA & Reports -->
+          <article class="asset-card amber">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge amber">BA &middot; BI &middot; Tài liệu</span>
+                <span class="kbd-mini">Phím [5]</span>
+              </div>
+              <h3 class="card-title">BA, BI, Đề xuất &amp; Báo cáo</h3>
+              <p class="card-desc">Tách riêng PDF đọc nhanh (Đề xuất La Festa Phu Quoc, Báo cáo Green Info, Bảng ĐMST) và bản Google Docs để nhóm sửa trực tiếp.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-amber" type="button" data-jump="babi">Xem danh mục BA/BI</button>
+              <a class="btn btn-amber-outline" href="https://drive.google.com/drive/folders/1IfJPmrda01hBo6rQEOuIWIahytKmY4nu" target="_blank" rel="noopener noreferrer">Drive BA &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Card 5: Design & Hardware -->
+          <article class="asset-card amber">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge amber">Thiết kế &middot; Phần cứng</span>
+                <span class="kbd-mini">Phím [6]</span>
+              </div>
+              <h3 class="card-title">Bản mạch ESP32, Kiến trúc &amp; In ấn QR</h3>
+              <p class="card-desc">Hồ sơ chế tạo mạch &amp; firmware Rust/Wokwi, sơ đồ 6 biểu đồ kỹ thuật và bộ ấn phẩm Poster, Flyer A5, Card A6 QR.</p>
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-amber" type="button" data-jump="design">Mở Thiết kế &amp; Slide</button>
+              <a class="btn btn-amber-outline" href="https://drive.google.com/drive/folders/1vXfJkT5jmSXi3du7byWoomuSLmFdJTdy" target="_blank" rel="noopener noreferrer">Drive Thiết kế &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Card 6: Pitching & Data Room -->
+          <article class="asset-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge">Data Room &middot; Chỉnh sửa</span>
+                <span class="kbd-mini">Google Drive</span>
+              </div>
+              <h3 class="card-title">Kho Lưu trữ Chung &amp; Slide Pitching</h3>
+              <p class="card-desc">Truy cập thư mục gốc Google Drive (00&ndash;05), Slide Proposal 16:9 và liên kết Canva Pitch Deck dùng cho Vòng Chung kết.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="https://drive.google.com/drive/folders/1WlfCZ8NatJDE0ZtJ-3u7UhE0IK1zvzPI" target="_blank" rel="noopener noreferrer">Mở Data Room &nearr;</a>
+              <a class="btn btn-outline" href="https://canva.link/46j6js8nmn3qa2u" target="_blank" rel="noopener noreferrer">Canva Deck &nearr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="notice-bar">
+          <div>
+            <strong>Cơ chế Hybrid an toàn:</strong> Trang GitHub Pages này chỉ làm cổng điều hướng trình chiếu; toàn bộ file gốc (BA, BI, Docs sửa bài, Slide) nằm trong Google Drive riêng tư (<a href="https://drive.google.com/drive/folders/1WlfCZ8NatJDE0ZtJ-3u7UhE0IK1zvzPI" target="_blank" rel="noopener noreferrer" style="color:#0f5132; font-weight:700;">GreenInfo_HIS26_Data_Room_Chung_Ket</a>), tránh lộ dữ liệu thi public.
+          </div>
+          <a class="btn btn-outline" href="https://drive.google.com/file/d/1ecoM9uAyugL0_ls-3RqtG5T3oErC1HuU/view" target="_blank" rel="noopener noreferrer">Mở Tóm tắt PDF (2.4MB) &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: WEB 3D -->
+    <section class="view-panel" id="panel-web3d" data-panel="web3d">
+      <div class="stage-bar">
+        <div class="stage-info">
+          <span class="tag-badge">Live 3D</span>
+          <strong>Web 3D Digital Twin &mdash; Nhà vòm Nông điện Trượt lồng</strong>
+        </div>
+        <div class="stage-controls">
+          <button class="btn btn-outline" type="button" id="btn-reload-3d">Tải lại 3D</button>
+          <button class="btn btn-amber-outline" type="button" data-jump="media">Video dự phòng</button>
+          <a class="btn btn-solid" href="../" target="_blank" rel="noopener noreferrer">Mở toàn trang 3D &nearr;</a>
+        </div>
+      </div>
+      <div class="embed-frame-wrap">
+        <div class="embed-placeholder" id="ph-3d">Đang khởi tạo mô hình Web 3D...</div>
+        <iframe class="embed-frame" id="frame-3d" title="Web 3D Digital Twin Green Info" data-src="../"></iframe>
+      </div>
+    </section>
+
+    <!-- TAB 3: APP AI -->
+    <section class="view-panel" id="panel-appai" data-panel="appai">
+      <div class="stage-bar">
+        <div class="stage-info">
+          <span class="tag-badge">Live App</span>
+          <strong>Open Agri-Hub App &mdash; Giám sát Cảm biến IoT &amp; AI Dưa lưới</strong>
+        </div>
+        <div class="stage-controls">
+          <button class="btn btn-outline" type="button" id="btn-reload-app">Tải lại App</button>
+          <button class="btn btn-outline" type="button" data-jump="web3d">Sang Web 3D [2]</button>
+          <a class="btn btn-solid" href="../app/" target="_blank" rel="noopener noreferrer">Mở riêng App &nearr;</a>
+        </div>
+      </div>
+      <div class="embed-frame-wrap">
+        <div class="embed-placeholder" id="ph-app">Đang khởi tạo ứng dụng AI Green Info...</div>
+        <iframe class="embed-frame" id="frame-app" title="Ứng dụng AI Green Info" data-src="../app/"></iframe>
+      </div>
+    </section>
+
+    <!-- TAB 4: VIDEO DEMO -->
+    <section class="view-panel" id="panel-media" data-panel="media">
+      <div class="content-wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Video Kể chuyện &amp; Clip Dự phòng Offline</h2>
+            <p class="sec-sub">Dùng trực tiếp khi thuyết trình hoặc làm phương án thay thế nếu Wi-Fi hội trường không tải kịp WebGL 3D.</p>
+          </div>
+          <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1GLMmJmlm1rarLHN3hBJUWeE94_c2NJ6U" target="_blank" rel="noopener noreferrer">Mở Thư mục Video Drive &nearr;</a>
+        </div>
+
+        <div class="video-stage">
+          <video id="story-video" class="video-player" controls playsinline preload="metadata" src="../assets/green_info_story_web.mp4"></video>
+          <div class="video-caption">
+            <span><strong>Green Info Story (Web MP4)</strong> &mdash; Phát trực tiếp từ repository GitHub Pages</span>
+            <a class="action-btn" href="../assets/green_info_story_web.mp4" target="_blank" rel="noopener noreferrer">Tải video MP4 &nearr;</a>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="asset-card sky">
+            <div>
+              <div class="card-top"><span class="tag-badge sky">Clip 3D &middot; Nội thất</span></div>
+              <h3 class="card-title">Walkthrough Luống Dưa lưới 3D</h3>
+              <p class="card-desc">Góc nhìn đi bộ tham quan không gian trồng dưa lưới &amp; hệ tưới nhỏ giọt bên trong nhà vòm.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="https://drive.google.com/file/d/1JSC30PgD0EZLAQ90nnL65zHZl-BZYhaS/view" target="_blank" rel="noopener noreferrer">Xem trên Drive &nearr;</a>
+            </div>
+          </article>
+
+          <article class="asset-card sky">
+            <div>
+              <div class="card-top"><span class="tag-badge sky">Clip 3D &middot; Cơ cấu</span></div>
+              <h3 class="card-title">Cơ chế Pin Trượt lồng Xoay nghiêng</h3>
+              <p class="card-desc">Mô phỏng đóng/mở các dãy pin quang điện thông minh để che nắng gắt và hạ nhiệt độ 4&ndash;6&deg;C.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="https://drive.google.com/file/d/1zf0Ez9k4k2XlT16qgFSGQYQWgJp4vsFi/view" target="_blank" rel="noopener noreferrer">Xem trên Drive &nearr;</a>
+            </div>
+          </article>
+
+          <article class="asset-card">
+            <div>
+              <div class="card-top"><span class="tag-badge">Kho Clip Gốc</span></div>
+              <h3 class="card-title">Thư mục GreenInfo_Video</h3>
+              <p class="card-desc">Toàn bộ file video render gốc dùng chèn vào Slide Canva hoặc tải về máy trước giờ G.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1bUdJQNo71wqXPAV7etxjgOfjaMmv7W_7" target="_blank" rel="noopener noreferrer">Mở Thư mục Gốc &nearr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: BA, BI & REPORTS -->
+    <section class="view-panel" id="panel-babi" data-panel="babi">
+      <div class="content-wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Phân khu Báo cáo: Tổng quan &middot; BA &middot; BI &middot; Biểu đồ</h2>
+            <p class="sec-sub">Tách riêng từng mảng để dễ trình bày theo câu hỏi của Cố vấn/BGK: dùng <strong>PDF</strong> khi chiếu và <strong>Google Docs/Drive</strong> khi nhóm cập nhật.</p>
+          </div>
+          <a class="btn btn-solid" href="https://drive.google.com/drive/folders/1WlfCZ8NatJDE0ZtJ-3u7UhE0IK1zvzPI" target="_blank" rel="noopener noreferrer">Mở Kho Data Room &nearr;</a>
+        </div>
+
+        <div class="cards-grid two-col">
+          <!-- Group 00: Executive Overview -->
+          <article class="asset-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge">00 &middot; Executive Summary</span>
+                <span class="kbd-mini">Đọc trước 2 phút</span>
+              </div>
+              <h3 class="card-title">Hồ sơ Tổng quan Green Info (PDF 2.4MB)</h3>
+              <p class="card-desc">Bản nén nhẹ tổng hợp toàn bộ ý tưởng Agrivoltaics, USP, giải pháp IoT/AI và giá trị cốt lõi dự án.</p>
+              <div class="card-meta">Thư mục: <code>00_Tong_Quan_Va_Ho_So_Du_An</code></div>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="https://drive.google.com/file/d/1ecoM9uAyugL0_ls-3RqtG5T3oErC1HuU/view" target="_blank" rel="noopener noreferrer">Mở PDF Tổng quan &nearr;</a>
+              <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1wcSMSTkeEf_HfoBQVtw6DLsmjK_PtUqo" target="_blank" rel="noopener noreferrer">Vào Thư mục 00 &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Group 02: La Festa Collaboration BA -->
+          <article class="asset-card amber">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge amber">02 &middot; BA &amp; Đề xuất Đối tác</span>
+                <span class="kbd-mini">La Festa Phu Quoc</span>
+              </div>
+              <h3 class="card-title">Đề xuất Hợp tác Green Info &times; La Festa Phu Quoc</h3>
+              <p class="card-desc">5 trụ cột hợp tác với khách sạn 5 sao: Edu-farm, trải nghiệm QR du khách, cung ứng F&amp;B tại chỗ, L&amp;D nhân sự và ESG.</p>
+              <div class="card-meta">Có cả PDF để chiếu &amp; Google Docs để sửa trực tiếp</div>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-amber" href="https://drive.google.com/file/d/1-R4bTMp9ty6L2gi3rwPHdQsDikXapNUP/view" target="_blank" rel="noopener noreferrer">Mở PDF Chiếu &nearr;</a>
+              <a class="btn btn-amber-outline" href="https://docs.google.com/document/d/1qHXXfwUchA3qQvi25rB82DEqfkwpI4Lyzc-h72haHKU/edit" target="_blank" rel="noopener noreferrer">Sửa Google Doc &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Group 02: Innovation Report & Full Report -->
+          <article class="asset-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge">02 &middot; BA &amp; Báo cáo Vòng 2</span>
+                <span class="kbd-mini">Chi tiết nghiệp vụ</span>
+              </div>
+              <h3 class="card-title">Bảng Đổi mới Sáng tạo &amp; Báo cáo GreenInfo</h3>
+              <p class="card-desc">Phân tích bài toán thị trường, luồng vận hành, mô hình kinh doanh và điểm mới công nghệ so với nhà kính truyền thống.</p>
+              <div class="card-meta">Thư mục: <code>02_BA_Nghiep_Vu_Va_De_Xuat</code></div>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="https://drive.google.com/file/d/1NSahVL6KzWbUXTOfqDUL7kNUPRJ6QsXV/view" target="_blank" rel="noopener noreferrer">Báo cáo PDF &nearr;</a>
+              <a class="btn btn-outline" href="https://drive.google.com/file/d/1uwrAJ3Zu66TCYlK_PBTcUgu4Ge0VGmmq/view" target="_blank" rel="noopener noreferrer">Bảng ĐMST PDF &nearr;</a>
+              <a class="btn btn-outline" href="https://docs.google.com/document/d/1KTkjQFb96KS2wG17r-O-TSOEmbkNN7kDqsVxVTYjVP8/edit" target="_blank" rel="noopener noreferrer">Sửa Doc &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Group 03: BI & ROI -->
+          <article class="asset-card sky">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge sky">03 &middot; BI, Tài chính &amp; ROI</span>
+                <span class="kbd-mini">Q&amp;A Kinh doanh</span>
+              </div>
+              <h3 class="card-title">Mô hình Tài chính, CAPEX / TCO 5 năm &amp; KPI</h3>
+              <p class="card-desc">Khu vực tập trung bảng tính chi phí đầu tư, dòng tiền, bài toán hoàn vốn và các chỉ số vận hành phục vụ phần Hỏi &ndash; Đáp BGK.</p>
+              <div class="card-meta">Thư mục: <code>03_BI_Tai_Chinh_Va_ROI</code> (nhóm tự thêm Google Sheet)</div>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="https://drive.google.com/drive/folders/1eDB87-yOil4BoVEkl108L_gWMtyUNmTg" target="_blank" rel="noopener noreferrer">Mở Thư mục BI &nearr;</a>
+              <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1Z9BxF_uTZ89S9LSZ4ccjUXExAmO2lTvD" target="_blank" rel="noopener noreferrer">Kho Biểu đồ &nearr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: DESIGN, HARDWARE & SLIDE -->
+    <section class="view-panel" id="panel-design" data-panel="design">
+      <div class="content-wrap">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Thiết kế Kỹ thuật &middot; Phần cứng &middot; Slide Pitching</h2>
+            <p class="sec-sub">Dễ dàng bật ngay sơ đồ bản mạch, ảnh ấn phẩm trải nghiệm QR hoặc mở bộ Slide 16:9 khi BGK hỏi chi tiết.</p>
+          </div>
+          <a class="btn btn-solid" href="https://drive.google.com/drive/folders/1vXfJkT5jmSXi3du7byWoomuSLmFdJTdy" target="_blank" rel="noopener noreferrer">Mở Thư mục 04 &nearr;</a>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Hardware & Firmware -->
+          <article class="asset-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge">04 &middot; Phần cứng &amp; IoT</span>
+              </div>
+              <h3 class="card-title">Hồ sơ Bản mạch ESP32 &amp; Firmware</h3>
+              <p class="card-desc">Hướng dẫn chế tạo mạch, sơ đồ đấu nối HD, ảnh chạy thực tế trên Wokwi (C++) và mã nguồn Rust ESP32-C3.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="https://drive.google.com/file/d/1YbYDNzQPtlCB4jyzQHGSFhujx2BPaKxz/view" target="_blank" rel="noopener noreferrer">PDF Bản mạch &nearr;</a>
+              <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1NobYxF3IgbETQ1ai2eJZg08hAnF7WFeL" target="_blank" rel="noopener noreferrer">Thư mục Firmware &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Printables & QR UX -->
+          <article class="asset-card sky">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge sky">04 &middot; Ấn phẩm Trải nghiệm QR</span>
+              </div>
+              <h3 class="card-title">Poster, Flyer A5 &amp; Card A6 QR 3D</h3>
+              <p class="card-desc">Bộ ấn phẩm đặt tại khu nghỉ dưỡng giúp du khách quét mã trải nghiệm nhà vòm 3D &amp; giám sát vườn trực tiếp.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-solid" href="https://drive.google.com/file/d/1lyw8p7ECgXApcVH2mIf9e6KlYjIFu_gL/view" target="_blank" rel="noopener noreferrer">Poster QR &nearr;</a>
+              <a class="btn btn-outline" href="https://drive.google.com/file/d/1HVpCDsTBdfOqdA_HaYGZZnI_44hEy55_/view" target="_blank" rel="noopener noreferrer">Card A6 &nearr;</a>
+              <a class="btn btn-outline" href="https://drive.google.com/file/d/1Wy9dPFszfpFqAbrXrvBdWdwrV86Mdrgr/view" target="_blank" rel="noopener noreferrer">Flyer A5 &nearr;</a>
+            </div>
+          </article>
+
+          <!-- Pitching Slide 16:9 & Canva -->
+          <article class="asset-card amber">
+            <div>
+              <div class="card-top">
+                <span class="tag-badge amber">05 &middot; Slide &amp; Pitching</span>
+              </div>
+              <h3 class="card-title">Bộ Slide 16:9 &amp; Canva Pitch Deck</h3>
+              <p class="card-desc">Bản Slide Proposal 16:9 PDF dự phòng khi mất mạng và liên kết Canva 14 trang để trình bày / chỉnh sửa nhanh.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-amber" href="https://drive.google.com/file/d/1vUvEYu6kq6PxaI0guYjjagkiGrBwcJWc/view" target="_blank" rel="noopener noreferrer">Proposal 16:9 PDF &nearr;</a>
+              <a class="btn btn-amber-outline" href="https://canva.link/46j6js8nmn3qa2u" target="_blank" rel="noopener noreferrer">Mở Canva &nearr;</a>
+              <a class="btn btn-outline" href="https://drive.google.com/drive/folders/13FY2AHxsxIGs7kOTJ1pv2NsobLgczXRb" target="_blank" rel="noopener noreferrer">Thư mục 05 &nearr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="notice-bar">
+          <div>
+            <strong>Mẹo thuyết trình mượt trên sân khấu:</strong> Mở sẵn tab <strong>[2] Web 3D</strong> và <strong>[3] App AI</strong> một lần trước khi lên trình bày để trình duyệt cache sẵn; khi nói chỉ cần bấm phím <code>2</code> / <code>3</code> / <code>4</code> / <code>5</code> / <code>6</code> để chuyển qua lại ngay lập tức.
+          </div>
+          <button class="btn btn-solid" type="button" data-jump="overview">Về Tổng quan [1]</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js?v=20261208a"></script>
+</body>
+</html>
