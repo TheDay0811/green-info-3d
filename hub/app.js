@@ -17,6 +17,17 @@
   const storyVideo = document.getElementById("story-video");
   const btnFullscreen = document.getElementById("btn-fullscreen");
   const lblFullscreen = document.getElementById("lbl-fullscreen");
+  const presenterBar = document.querySelector(".presenter-bar");
+
+  /** Keep embedded Web 3D / App AI stage height exact regardless of topbar wrap height. */
+  function syncStageHeight() {
+    const activePanel = document.querySelector(".view-panel.active");
+    const stageBar = activePanel ? activePanel.querySelector(".stage-bar") : null;
+    const chromeH =
+      (presenterBar ? presenterBar.offsetHeight : 58) +
+      (stageBar ? stageBar.offsetHeight : 0);
+    document.documentElement.style.setProperty("--chrome-h", `${chromeH}px`);
+  }
 
   /** Lazy-load an embedded live app iframe on first visit and hide its placeholder once loaded. */
   function ensureIframeLoaded(frameEl, placeholderEl) {
@@ -74,6 +85,8 @@
 
     if (target === "web3d") ensureIframeLoaded(frame3d, ph3d);
     if (target === "appai") ensureIframeLoaded(frameApp, phApp);
+
+    requestAnimationFrame(syncStageHeight);
 
     if (updateHash) {
       history.replaceState(null, "", `#${target}`);
@@ -136,9 +149,12 @@
     }
   });
 
+  window.addEventListener("resize", syncStageHeight);
+
   // Restore tab from URL hash if bookmarked (e.g., #web3d, #babi)
   const initialHash = window.location.hash.replace("#", "").trim();
   if (initialHash) {
     activateTab(initialHash, false);
   }
+  syncStageHeight();
 })();
